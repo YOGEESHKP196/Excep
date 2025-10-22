@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exception Handling</title>
+</head>
+<body>
+    <h1>Exception Handling</h1>
+</body>
+<script>
+console.log("Try and Catch");
+let num1 = 55;
+let num2 = 0;
+try{
+    console.log(division(num1,num2));
+    console.log("This line will not be executed");
+}catch(e){
+    console.log(e);
+}finally{
+    console.log("Finally block is executed");
+}
+
+function divison(num1,num2){
+    if(num2==0){
+        throw new Error("Can't divide by zero");
+    }else{
+        return num1/num2;
+    }
+}
+</script>
+</html>
